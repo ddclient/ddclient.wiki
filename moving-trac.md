@@ -1,6 +1,10 @@
 # Migrating trac from sf.net
-
 Recently sf.net [announced](http://sourceforge.net/blog/hosted-apps-migration-update/) they would retire their hosted apps so I wondered if I could import the backup into a virtual machine.  These are my notes while testing.  They probably aren't complete but it should be a good lead.
+
+I wrote the documentation while testing the situation on ddclient so replace ddclient with the name of your project.
+
+This document is currently available as [moving trac on github](https://github.com/wimpunk/ddclient/wiki/moving-trac).
+
 # Preparing the virtual machine
 I'm using [debian 6 from thoughtpolice](http://www.thoughtpolice.co.uk/vmware/#debian6.0) as the startimage.  I change the default passwords and add my public ssh-key to make remote access much easier.  After these step, update the system:
 
@@ -8,6 +12,7 @@ I'm using [debian 6 from thoughtpolice](http://www.thoughtpolice.co.uk/vmware/#d
     apt-get upgrade
 
 Now we have a system where we can install trac.
+
 # Installing trac
 This part is ratter easy:
 
@@ -35,8 +40,7 @@ Restore the backup:
 # Restoring the trac environment
 We simply have to put the files back where they belong
 
-   cd /opt
-   tar -xvzf /tmp/ddclient_trac_files.tar.gz
+    tar -xvzf -C /opt ddclient_trac_files.tar.gz
 
 After restoring change the database configuration in `trac.ini` to `mysql://trac@localhost/trac_ddclient`.  If you synchronized your svn repository, you can also change the repository configuration in trac.ini to point to your backup.  Don't forget to run `trac-admin resync` after you changed this setting.
 
