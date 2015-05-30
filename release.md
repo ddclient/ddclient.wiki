@@ -15,36 +15,36 @@ repository
   * updating version number in ddclient
   * tag the current version in git and push it:
 
-        git tag -a v3.8.2 -m 'Release of version 3.8.2'
-        git push origin v3.8.2
+        git tag -a v3.8.3 -m 'Release of version 3.8.3'
+        git push origin v3.8.3
 
   * tagging current version: see [svn book](http://svnbook.red-bean.com/nightly/en/svn-book.html#svn.branchmerge.tags.mkcomplex)
 
-        svn copy https://ddclient.svn.sourceforge.net/svnroot/ddclient/trunk \
-          https://ddclient.svn.sourceforge.net/svnroot/ddclient/tags/release-3.8.2
+        svn copy svn+ssh://wimpunk@svn.code.sf.net/p/ddclient/code/trunk \
+          svn+ssh://wimpunk@svn.code.sf.net/p/ddclient/code/release-3.8.3
 
   * Creating bz2 and gz file and tetten:
 
-        cp ChangeLog trunk/release/ddclient-3.8.2
-        cp tags/release-3.8.1 trunk/release/ddclient-3.8.2
+        cp -R tags/release-3.8.3 trunk/release/ddclient-3.8.3
+        cp ChangeLog trunk/release/ddclient-3.8.3
         cd trunk/release
-        # remove unneeded files
-        rm -Rf release patches
+        ## remove unneeded files
+        #rm -Rf release patches
         # creating archives
-        tar -cvzf ddclient-3.8.1.tar.gz ddclient-3.8.1
-        tar -cvjf ddclient-3.8.1.tar.bz2 ddclient-3.8.1
-  * transfert using project page
-  * creating release:
-
-    Release Notes 3.6.5    | 2004-11-24
-    ---------------------- | -----------------------
-    ddclient-3.6.5.tar.bz2 | 33311 | 0 | Any | .bz2
-    ddclient-3.6.5.tar.gz  | 35726 | 0 | Any | .gz
+        tar -cvzf ddclient-3.8.3.tar.gz ddclient-3.8.3
+        tar -cvjf ddclient-3.8.3.tar.bz2 ddclient-3.8.3
+  * transfert using project page:
+    * create a new folder named to the release
+    * add the two files
+    * add the RELEASENOTE as readme.txt
   * update news
   * mail to ddclient-support
-  * update freshmeat
-  * check wikipages for version number and adding new features if needed
-  * [dyndns update](https://www.dyndns.com/developers/listings/3)
+  * update freshmeat, which is now called freecode but seems to be unmaintained
+    since 2014-06-18.
+  * check wikipages for version number and adding new features if needed,
+    although they should get updated while doing the commits.
+  * [dyndns update](https://www.dyndns.com/developers/listings/3): the link is
+    broken and it seems like there is no link to ddclient anymore on the site
 
 # website
 
