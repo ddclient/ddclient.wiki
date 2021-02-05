@@ -184,6 +184,34 @@ Example ddclient.conf file entries:
     password=my-easydns.com-password                          \
     my-toplevel-domain.com,my-other-domain.com
 
+# googledomains
+
+The 'googledomains' protocol is used by DNS service offered by domains.google.com.
+
+configuration          | information 
+-----------------------|-------------
+protocol= googledomains     |
+use=web | configure ddclient to use perform your public IP lookup on the public internet via web request
+web=url  |  url ddclient will check to lookup public IP via web request
+login=service-login    | login name generated in Synthetic DNS record, ref https://support.google.com/domains/answer/6147083
+password=service-password | login password generated in Synthetic DNS record, ref https://support.google.com/domains/answer/6147083
+fully.qualified.host   | the host registered with the service
+
+Note: to update a root domain, ensure your Google Domains synthetic record is configured using `@`, reference above Synthetic Record documentation.
+
+Example ddclient.conf file entries:
+
+    use=web
+    web=https://domains.google.com/checkip
+    protocol=googledomains
+    ssl=yes
+
+    login=yourloginusername
+    password=yourpassword
+
+    fully.qualified.host
+
+
 # namecheap
 
 The 'namecheap' protocol is used by DNS service offered by www.namecheap.com.
