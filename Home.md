@@ -10,14 +10,9 @@ According to [cudeso.be](http://linux.cudeso.be/):
 
 ## News
 
-All news can be found on [the news page](/p/ddclient/news/) but this are the lastest messages
+The latest release information can be found at https://github.com/ddclient/ddclient/releases
 
- * [Important notice: changes are coming](https://sourceforge.net/news/?group_id=116817&id=308798)
- * [Ddclient 3.8.1 is finally released](https://sourceforge.net/news/?id=301973&group_id=116817) 
- * [Preparing for a new release](https://sourceforge.net/news/?id=291691&group_id=116817)
- * [Ddclient website moved to trac](https://sourceforge.net/news/?id=274333&group_id=116817) 
-
-You can also check the mailinglist to find out what's going on.
+You can also check the mailinglist to find out what's going on.   ## If you can find it. The SourceForge version has been closed since 2012 ##
 
 ## Installation
 
