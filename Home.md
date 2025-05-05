@@ -1,4 +1,4 @@
-# ddclient Wiki Home
+****# ddclient Wiki Home
 
 ## Introduction
 
@@ -23,12 +23,12 @@ You can also check the mailinglist to find out what's going on.
 
 Most distributions have a recent version of ddclient.  Use it unless you really need the latest version. On debian-based systems you can run ``apt-get install ddclient`` and it will install ddclient.  Unless there is a good reason, you should't use the download link.
 
-[[download_button]]
+[[download_button]]  ## BROKEN - EMPTY LINK ##
 
 Ddclient doesn't have an automatic installation procedure. Get the tar-file from using the download button and untar it. Copy the perl script to your favorite location (ex. /usr/sbin)
 and create a ``/etc/ddclient/ddclient.conf`` configuration file. Don't forget to create the cache directory.
 
-If you want the bleeding edge of ddclient, you can access the latest version using svn. Instructions can be found on [the code section](/p/ddclient/code/).
+If you want the bleeding edge of ddclient, you can access the latest version using svn. Instructions can be found on [the code section](/p/ddclient/code/).  ## BROKEN - DEAD 404 LINK ##
 
 When upgrading just replace the ddclient file by the one from the package, read the release notes and modify the cache file.
 
